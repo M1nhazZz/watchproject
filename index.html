@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POEDAGAR | Premium Watches</title>
+    <meta name="description"
+        content="Discover POEDAGAR's premium collection of luxury watches. Wear Time. Define Style.">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">POEDAGAR</a>
+            <div class="cart-icon-container" id="cart-toggle">
+                <i class="fa-solid fa-shopping-bag"></i>
+                <span id="cart-badge" class="cart-badge">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Wear Time.<br>Define Style.</h1>
+                <p class="hero-tagline">Experience the epitome of luxury and precision. Crafted for those who dictate
+                    their own pace.</p>
+                <a href="#featured" class="cta-button">Shop Now</a>
+            </div>
+            <div class="hero-image-wrapper">
+                <img src="images/imagewatch5.jpg" alt="POEDAGAR Featured Watch" class="hero-image">
+            </div>
+        </section>
+
+        <section class="products-section" id="featured">
+            <div class="section-header">
+                <h2>Featured Collection</h2>
+                <div class="gold-line"></div>
+            </div>
+            <div id="product-grid" class="product-grid">
+                <!-- Products dynamically injected via JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <h2 class="footer-logo">POEDAGAR</h2>
+            <p>&copy; 2026 POEDAGAR Watches. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Overlay & Sidebar -->
+    <div id="cart-overlay" class="cart-overlay"></div>
+    <aside id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button id="close-cart" class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <!-- Cart items injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
